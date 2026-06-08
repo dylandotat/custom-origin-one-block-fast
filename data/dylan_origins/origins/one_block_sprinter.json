@@ -1,0 +1,8 @@
+{
+  "powers": [
+    "dylan_origins:one_block_sprinter/one_block_tall",
+    "dylan_origins:one_block_sprinter/run_fast"
+  ],
+  "icon": "minecraft:sugar",
+  "impact": 2
+}

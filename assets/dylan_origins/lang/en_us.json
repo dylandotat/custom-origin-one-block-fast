@@ -1,0 +1,8 @@
+{
+  "origin.dylan_origins.one_block_sprinter.name": "One Block Sprinter",
+  "origin.dylan_origins.one_block_sprinter.description": "Small enough to fit through one-block gaps and quick enough to outrun most trouble.",
+  "power.dylan_origins.one_block_sprinter/one_block_tall.name": "One Block Tall",
+  "power.dylan_origins.one_block_sprinter/one_block_tall.description": "You are one block tall and narrow, letting you fit through smaller spaces.",
+  "power.dylan_origins.one_block_sprinter/run_fast.name": "Run Fast",
+  "power.dylan_origins.one_block_sprinter/run_fast.description": "You run much faster than a normal player."
+}
